@@ -40,6 +40,9 @@ Thumbs.db
 .env.test.local
 .env.production.local
 
+# Keep .env.example for reference
+!.env.example
+
 # Logs
 *.log
 
